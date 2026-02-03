@@ -1,12 +1,10 @@
 import React, { useEffect, useState } from 'react';
-
 const UserComponent = () => {
   const [users, setUsers] = useState([]);
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [editingId, setEditingId] = useState(null);
   const [count, setCount] = useState(0);
-  
  useEffect(() => {
     setCount(users.length);
   },[users])
